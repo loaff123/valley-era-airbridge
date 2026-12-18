@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scenes/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/world/valley_world.tscn" id="2_world"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/interface.tscn" id="3_ui"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="ValleyWorld" parent="." instance=ExtResource("2_world")]
+
+[node name="Interface" parent="." instance=ExtResource("3_ui")]
