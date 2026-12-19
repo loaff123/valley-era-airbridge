@@ -43,6 +43,6 @@
 
 ## 制作与权利声明
 
-开发过程中使用了生成式 AI 协助编写程序、叙事文本和资产生成脚本。模型由 Blender 脚本构建，家庭版画由代码绘制，配乐和音效由脚本合成。
+模型由 Blender 脚本构建，家庭版画由代码绘制，配乐和音效由脚本合成。
 
 本项目公开源工程供查阅，保留原有权利声明。游戏自制内容未另授第三方独立复用许可。Godot、第三方组件和 Noto Sans SC 各自适用随附许可，详见[资产与许可清单](airbridge-godot/docs/ASSETS_AND_LICENSES.md)及[许可原文](Play-Airbridge-Godot/LICENSES/)。

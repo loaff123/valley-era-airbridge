@@ -43,6 +43,6 @@ Press **Space** to pause or resume and **F1** to open the guide. You can keep ma
 
 ## Credits and rights
 
-Generative AI assisted with programming, narrative text and asset generation scripts. Blender scripts built the models, code drew the household illustrations, and scripts synthesized the music and sound effects.
+Blender scripts built the models, code drew the household illustrations, and scripts synthesized the music and sound effects.
 
 The source project is available for inspection. No separate reuse license is granted for the original game content. Third-party components retain their respective licenses. See the [asset and license inventory](airbridge-godot/docs/ASSETS_AND_LICENSES.md) and [license texts](Play-Airbridge-Godot/LICENSES/) for Godot, Noto Sans SC and other third-party components.
